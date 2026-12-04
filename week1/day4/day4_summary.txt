@@ -1,0 +1,93 @@
+## **Structured Outputs – Short Notes**
+
+### **1. Problem: Unstructured Output**
+
+- LLMs usually generate conversational text (paragraphs).
+- Difficult for programs to extract specific information from inconsistent text.
+- Manual interpretation doesn't scale for large applications.
+- Software needs predictable, machine-readable data.
+
+### **2. Solution: Structured Output**
+
+Convert LLM responses into **JSON format**.
+
+Example:
+
+**Unstructured output:**
+
+```
+The customer's name is Rahul.
+His email is rahul@gmail.com.
+He has a payment issue.
+```
+
+**Structured output:**
+
+```
+{
+    "name": "Rahul",
+    "email": "rahul@gmail.com",
+    "issue": "payment"
+}
+```
+
+Now Python can directly access individual fields:
+
+```
+data["name"]data["email"]data["issue"]
+```
+
+### **3. Important Concepts**
+
+| Concept           | Meaning                                                    |
+| ----------------- | ---------------------------------------------------------- |
+| JSON              | Standard format for storing and exchanging structured data |
+| Schema            | Defines the expected structure of data                     |
+| Pydantic          | Python library for defining schemas and validating data    |
+| System Prompt     | Instructions that guide the LLM's response                 |
+| Structured Output | LLM response in a predefined format                        |
+
+### **4. Role of Pydantic**
+
+Pydantic defines what fields the LLM should return and validates the data.
+
+Example:
+
+```
+from pydantic import BaseModelclass Customer(BaseModel):    name: str    email: str    issue: str
+```
+
+Here:
+
+- `Customer` → Schema/model.
+- `name`, `email`, `issue` → Required fields.
+- `str` → Expected data type.
+
+### **5. Overall Workflow**
+
+**User Input**
+
+**LLM + System Prompt**
+
+**Pydantic Schema**
+
+**Structured JSON Output**
+
+**Python Application / Decision Making**
+
+### **6. Interview Takeaway**
+
+**Why do we need structured outputs in LLM applications?**
+
+Structured outputs make LLM responses predictable and machine-readable. Using JSON and Pydantic, we can define the expected schema, validate the response, and pass the extracted data directly to downstream application logic.
+
+
+
+Remember
+
+
+
+- JSON = Data format.
+- Pydantic = Schema definition + validation.
+- System Prompt = Instructions to the LLM.
+- Structured Output = Predictable machine-readable response.
