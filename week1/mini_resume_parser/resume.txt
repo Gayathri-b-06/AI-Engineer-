@@ -1,0 +1,48 @@
+# Rahul Sharma
+**Python Backend Developer**
+
+Email: rahul.sharma@example.com  
+Phone: +91 98765 43210  
+Location: Hyderabad, India
+
+### Professional Summary
+Computer Science graduate with hands-on experience in Python programming and backend development. Interested in building web applications and developing REST APIs. Familiar with database management, version control, and software development fundamentals.
+
+### Education
+**B.Tech in Computer Science and Engineering**  
+ABC Institute of Technology  
+2022–2026
+
+### Technical Skills
+- Python
+- Flask
+- Django
+- REST API Development
+- MySQL
+- PostgreSQL
+- Git and GitHub
+- Object-Oriented Programming
+- Data Structures and Algorithms
+- HTML and CSS
+- Docker
+- Linux
+
+### Projects
+
+**1. Student Management System**
+- Developed a backend application using Python and Flask.
+- Created REST APIs to manage student records.
+- Used MySQL for storing and retrieving student information.
+
+**2. E-commerce Backend Application**
+- Built backend functionality using Python and Django.
+- Implemented product management and user authentication.
+- Worked with PostgreSQL for database operations.
+- Used GitHub for version control.
+
+### Experience
+**Python Developer Intern – ABC Technologies**
+June 2025 – August 2025
+- Assisted in developing backend APIs.
+- Fixed bugs and improved existing application functionality.
+- Worked with a team using Git and GitHub.
